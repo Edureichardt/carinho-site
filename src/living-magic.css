@@ -1,0 +1,98 @@
+.living-magic{position:relative;overflow:hidden}
+.living-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.35rem;margin-top:1.6rem}
+.living-card,.living-finale{background:linear-gradient(180deg,rgba(33,25,28,.92),rgba(20,16,19,.96));border:1px solid rgba(195,164,111,.28);border-radius:28px;padding:1.3rem;box-shadow:0 18px 60px rgba(0,0,0,.24)}
+.living-card h3,.living-finale h3,.living-love-note h4{margin:.25rem 0 .65rem;font-family:Georgia,serif;color:#f5e5c4}
+.living-card p,.living-finale p,.living-love-note em{color:#dcc8ab}
+.living-actions{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-top:.8rem}
+.living-actions.two>*{flex:1 1 180px}
+.living-status{display:block;margin-top:.8rem;color:#cdb58f}
+.floating-helper-toggle{position:fixed;right:1rem;bottom:1rem;z-index:21;display:flex;gap:.45rem;padding:.45rem;background:rgba(20,16,18,.88);border:1px solid rgba(198,166,104,.3);border-radius:999px;backdrop-filter:blur(8px)}
+.floating-helper-toggle button{border:0;background:transparent;color:#e8d4b1;padding:.45rem .8rem;border-radius:999px;font-size:.82rem;cursor:pointer}
+.floating-helper-toggle .active{background:rgba(190,143,81,.18);outline:1px solid rgba(198,166,104,.35)}
+.floating-companion{position:fixed;z-index:22;width:116px;touch-action:none;user-select:none}
+.floating-companion.dragging{filter:drop-shadow(0 12px 22px rgba(0,0,0,.28))}
+.floating-figure{display:block;width:100%;padding:0;border:0;background:none;cursor:grab}
+.floating-companion.dragging .floating-figure{cursor:grabbing}
+.floating-speech{margin-top:.25rem;background:rgba(24,18,20,.92);border:1px solid rgba(198,166,104,.25);border-radius:18px;padding:.7rem;box-shadow:0 18px 40px rgba(0,0,0,.22)}
+.floating-speech strong{display:block;color:#f0deb7;font-size:.92rem}
+.floating-speech p{margin:.25rem 0 .35rem;color:#dfc9aa;font-size:.83rem;line-height:1.3}
+.floating-speech small{color:#bda37d;font-size:.73rem}
+.mini-calcifer,.mini-turnip{width:100%;height:auto;filter:drop-shadow(0 12px 24px rgba(0,0,0,.25))}
+.mini-calcifer.glow{animation:calciferPulse 2.2s infinite ease-in-out}
+.mini-turnip.wave{animation:turnipBob 2s infinite ease-in-out}
+@keyframes calciferPulse{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-6px) scale(1.04)}}
+@keyframes turnipBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.castle-runway{position:relative;min-height:235px;padding:.8rem;border-radius:24px;background:linear-gradient(180deg,#2e2c37,#141519);overflow:hidden;border:1px solid rgba(198,166,104,.18)}
+.castle-runway::before{content:'';position:absolute;inset:auto 0 0;height:44%;background:linear-gradient(180deg,transparent,#18161b 25%,#222124);z-index:0}
+.castle-runway::after{content:'';position:absolute;left:0;right:0;bottom:30px;height:2px;background:linear-gradient(90deg,transparent,rgba(238,214,170,.45),transparent)}
+.castle-runway.petals::before{box-shadow:inset 0 0 0 999px rgba(255,255,255,0)}
+.castle-runway.petals .little-castle::after{content:'✦  ✿  ✦  ✿';position:absolute;left:6%;bottom:10px;color:#d8bb93;letter-spacing:.6rem;font-size:1rem;opacity:.85;animation:petalLine 2.6s ease}
+@keyframes petalLine{from{opacity:0;transform:translateX(-30px)}to{opacity:.85;transform:translateX(0)}}
+.little-castle{position:relative;width:min(100%,340px);display:block;margin:0 auto;transform:translateX(-18%);transition:transform 3.8s cubic-bezier(.17,.67,.19,1.01)}
+.little-castle.marching{transform:translateX(28%)}
+.little-castle.marching .smoke{animation:smokeFloat 2.2s infinite linear}
+.little-castle.marching path:nth-of-type(1),.little-castle.marching path:nth-of-type(2){animation:legSwing 1s infinite alternate ease-in-out}
+@keyframes legSwing{from{transform:translateY(0)}to{transform:translateY(4px)}}
+@keyframes smokeFloat{from{transform:translateY(0)}to{transform:translateY(-12px)}}
+.castle-runway-note{position:absolute;left:1rem;right:1rem;bottom:1rem;text-align:center;color:#d8c19d;font-size:.9rem;z-index:1}
+.twilight-scene{position:relative;min-height:250px;border-radius:24px;overflow:hidden;background:radial-gradient(circle at 70% 25%,rgba(186,203,255,.25),transparent 18%),linear-gradient(180deg,#1a2740,#0f131d 68%);border:1px solid rgba(188,204,255,.16)}
+.twilight-trees,.twilight-rain,.twilight-moon,.apple-moon,.twilight-fireflies{position:absolute;inset:0}
+.twilight-trees::before,.twilight-trees::after{content:'';position:absolute;left:0;right:0;bottom:0;height:70%;background:radial-gradient(circle at 15% 95%,#1a2330 0 18%,transparent 19%),radial-gradient(circle at 38% 96%,#1a2330 0 22%,transparent 23%),radial-gradient(circle at 58% 96%,#15202d 0 20%,transparent 21%),radial-gradient(circle at 79% 96%,#1d2633 0 18%,transparent 19%),linear-gradient(180deg,transparent 0 35%,#12161e 36% 100%)}
+.twilight-trees::after{filter:blur(12px);opacity:.45;transform:scale(1.02)}
+.twilight-rain{opacity:0;transition:opacity .4s ease}
+.twilight-rain::before{content:'';position:absolute;inset:0;background-image:linear-gradient(transparent 0 10%,rgba(210,220,255,.42) 10% 12%,transparent 12% 100%);background-size:16px 26px;transform:skewX(-12deg);animation:rainFall .85s infinite linear}
+.twilight-scene.mist .twilight-rain{opacity:1}
+@keyframes rainFall{from{background-position:0 0}to{background-position:-10px 26px}}
+.twilight-moon{display:flex;justify-content:flex-end;align-items:flex-start;padding:1.25rem}
+.twilight-moon::before{content:'';width:84px;height:84px;border-radius:50%;background:radial-gradient(circle,#f0f5ff 0 20%,#97b0e8 55%,rgba(151,176,232,.15) 72%,transparent 73%);box-shadow:0 0 60px rgba(178,198,255,.22)}
+.apple-moon{display:grid;place-items:end center;padding-bottom:1.4rem}
+.apple-core{position:relative;width:78px;height:78px;border:0;border-radius:48% 48% 46% 46%;background:radial-gradient(circle at 30% 30%,#ff6f6f,#c92635 65%,#7c1422);box-shadow:0 12px 36px rgba(0,0,0,.25),0 0 0 0 rgba(255,95,95,.2);transform:scale(.95);transition:.4s ease;pointer-events:none}
+.apple-core::before,.apple-core::after{content:'';position:absolute;top:16px;width:39px;height:45px;border-radius:50%;background:inherit}
+.apple-core::before{left:6px}.apple-core::after{right:6px}
+.apple-core .stem{position:absolute;left:35px;top:-10px;width:6px;height:18px;background:#5f422d;border-radius:4px}
+.apple-core .leaf{position:absolute;left:43px;top:-6px;width:20px;height:12px;background:#92b87a;border-radius:20px 0 20px 0;transform:rotate(24deg)}
+.apple-moon.open .apple-core{transform:scale(1.06);box-shadow:0 14px 38px rgba(0,0,0,.28),0 0 0 16px rgba(255,95,95,.08)}
+.twilight-fireflies span{position:absolute;width:8px;height:8px;border-radius:50%;background:#fff7b8;box-shadow:0 0 10px #fff7b8;left:calc(10% + var(--i) * 10%);top:calc(25% + (var(--i) % 4) * 12%);animation:fly 4s infinite ease-in-out;animation-delay:calc(var(--i) * .22s);opacity:0}
+.twilight-scene.glow .twilight-fireflies span{opacity:1}
+@keyframes fly{0%,100%{transform:translateY(0) translateX(0)}50%{transform:translateY(-10px) translateX(7px)}}
+.arena-stage{position:relative;min-height:250px;border-radius:24px;background:linear-gradient(180deg,#35282c,#181217);border:1px solid rgba(198,166,104,.16);overflow:hidden}
+.arena-stage::before{content:'';position:absolute;left:0;right:0;bottom:0;height:46%;background:linear-gradient(180deg,transparent,#1c151a 18%,#251d22)}
+.arena-stage::after{content:'';position:absolute;inset:0;background:radial-gradient(circle at 18% 22%,rgba(255,173,101,.22),transparent 20%),radial-gradient(circle at 82% 12%,rgba(255,81,81,.12),transparent 16%)}
+.arena-emblem{position:absolute;left:1rem;top:1rem;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:rgba(255,198,107,.12);color:#f3c779;border:1px solid rgba(243,199,121,.22);font-size:1.4rem}
+.target{position:absolute;right:2rem;top:48%;transform:translateY(-50%);width:104px;height:104px;border-radius:50%;display:grid;place-items:center;background:#f5e1bc;box-shadow:0 0 0 15px #bc3c39,0 0 0 30px #f5e1bc,0 0 0 45px #bc3c39}
+.target span{display:none}
+.target.done{box-shadow:0 0 0 15px #bc3c39,0 0 0 30px #f5e1bc,0 0 0 45px #bc3c39,0 0 35px rgba(255,173,101,.35)}
+.arrow-shot{position:absolute;left:1.25rem;top:56%;width:110px;height:6px;background:linear-gradient(90deg,#b38a58,#f4d199);transform-origin:left center;animation:arrowIdle 2.8s infinite ease-in-out}
+.arrow-shot::before{content:'';position:absolute;right:-10px;top:-5px;border-left:14px solid #e6dad0;border-top:8px solid transparent;border-bottom:8px solid transparent}
+.arrow-shot::after{content:'';position:absolute;left:-1px;top:-7px;width:14px;height:18px;border-left:4px solid #bc5d47;border-top:3px solid transparent;border-bottom:3px solid transparent}
+.arena-stage.pulse-1 .arrow-shot{animation:arrowFire .7s ease}
+@keyframes arrowIdle{0%,100%{transform:translateX(0)}50%{transform:translateX(10px)}}
+@keyframes arrowFire{0%{transform:translateX(0)}55%{transform:translateX(340px)}100%{transform:translateX(0)}}
+.arena-score{display:inline-flex;align-items:center;justify-content:center;padding:.9rem 1rem;border-radius:999px;background:rgba(247,221,173,.08);border:1px solid rgba(198,166,104,.24);color:#f3debb}
+.volley-stage{position:relative;min-height:250px;border-radius:24px;background:linear-gradient(180deg,#2c364f,#161923 58%,#242f2a 58%,#1c221f 100%);border:1px solid rgba(198,166,104,.16);overflow:hidden}
+.volley-net{position:absolute;left:50%;top:34%;bottom:18%;width:4px;background:#e5dccf;transform:translateX(-50%)}
+.volley-net::before{content:'';position:absolute;left:-60px;right:-60px;top:10px;bottom:0;background-image:linear-gradient(rgba(255,255,255,.18) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.14) 1px,transparent 1px);background-size:14px 14px}
+.volley-ball{position:absolute;left:18%;bottom:28%;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 30% 30%,#fff8e4,#f1c782 70%,#d49348);color:#9b4f37;font-size:1.2rem;font-weight:700;box-shadow:0 12px 20px rgba(0,0,0,.25);transition:transform 1.2s cubic-bezier(.18,.64,.22,1),left 1.2s cubic-bezier(.18,.64,.22,1),bottom 1.2s cubic-bezier(.18,.64,.22,1)}
+.volley-ball.flying{left:74%;bottom:56%;transform:rotate(540deg)}
+.volley-scoreboard{position:absolute;top:1rem;left:1rem;padding:.75rem 1rem;border-radius:18px;background:rgba(22,18,20,.58);border:1px solid rgba(198,166,104,.22);color:#f3debb;display:grid;gap:.15rem}
+.living-finale{display:grid;grid-template-columns:1.2fr 1fr;gap:1rem;margin-top:1.35rem;align-items:start}
+.living-tags{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:.9rem}
+.living-tags span{padding:.55rem .8rem;border-radius:999px;background:rgba(247,221,173,.06);border:1px solid rgba(198,166,104,.16);color:#d8c29f;font-size:.9rem}
+.living-tags .done{background:rgba(165,119,62,.18);color:#f3e0bb}
+.living-love-note{padding:1rem 1.05rem;border-radius:22px;background:linear-gradient(180deg,rgba(109,68,56,.18),rgba(27,20,23,.48));border:1px solid rgba(198,166,104,.18)}
+@media (max-width: 980px){
+  .living-grid,.living-finale{grid-template-columns:1fr}
+}
+@media (max-width: 720px){
+  .floating-helper-toggle{right:.7rem;left:.7rem;bottom:.7rem;justify-content:center}
+  .floating-companion{width:98px}
+  .floating-speech{padding:.55rem .65rem}
+  .living-card,.living-finale{padding:1rem}
+  .twilight-scene,.arena-stage,.volley-stage,.castle-runway{min-height:220px}
+  .little-castle{width:min(100%,280px)}
+}
+@media (max-width: 560px){
+  .floating-companion{left:12px!important;top:auto!important;bottom:86px}
+  .arena-score{width:100%}
+  .volley-scoreboard{right:1rem;left:auto}
+}

@@ -24,3 +24,9 @@ Faça backup do projeto antigo antes de copiar os arquivos. O ZIP contém a nova
 
 ## Verificação
 Sintaxe JSX analisada com o parser TypeScript, integridade das 23 imagens verificadas e fluxo dos sete novos selos testado com hooks simulados. A instalação de dependências não funcionou no ambiente de criação, portanto o build e a reprodução real do vídeo precisam ser testados localmente.
+
+## Expansão — Encantos e Crepúsculo (Capítulos VI e VII)
+
+Mantém os cinco capítulos da versão Ala Encantada, sem alterar os arquivos de imagens, player, enigmas e componentes anteriores. Acrescenta dois capítulos e dois links de navegação. O ateliê de Sophie, Cabeça de Nabo, estrelas cadentes, café da manhã com Calcifer, maçã de Forks, ciclo lunar, quiz de cinco perguntas e ingressos de cinema dão oito selos extras. Os selos concluídos usam a mesma chave de armazenamento local dos dez anteriores; as tentativas parciais dos novos minijogos são reiniciadas ao recarregar. O relicário final é independente dos baús anteriores. As novas ilustrações são SVG/CSS, sem assets de filmes nem dependências adicionais. A nova interface inclui media queries para telas pequenas e redução de movimento.
+
+Validação desta expansão: parser JSX, teste de todos os oito selos (incluindo respostas incorretas e abertura do relicário com hooks simulados), comparação dos arquivos da versão anterior e integridade do ZIP. Não foi possível executar o build ou um teste visual em navegador neste ambiente, pois as dependências do projeto não estão instaladas.

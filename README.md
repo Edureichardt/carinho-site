@@ -1,16 +1,26 @@
-# React + Vite
+# O Reino dos Lírios — Edu & Mi
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Edição medieval romântica — expansão da Ala Encantada do site, com React e Vite. Inclui 23 fotos originais, contador desde 22/08/2026, galeria com filtros, favoritos, três segredos, carta e player do YouTube. Favoritos e segredos são locais ao navegador, sem servidor.
 
-Currently, two official plugins are available:
+## Ala Encantada (Capítulo V)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Homenagem ao filme O Castelo Animado: ilustrações vetoriais próprias de um castelo ambulante e Calcifer, quatro destinos mágicos, três enigmas, altar de runas e baú com mensagem exclusiva. São sete novos selos, separados dos três segredos originais. O progresso e os mundos visitados são guardados no navegador. Não foram acrescentadas dependências.
 
-## React Compiler
+## Executar
+Use Node 22.12+ (ou versão compatível com o Vite do projeto original).
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm ci
+npm run dev
+```
 
-## Expanding the Oxlint configuration
+Abra o endereço mostrado pelo Vite. Para publicar no Vercel, use `npm run build` e diretório de saída `dist`.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Trilha sonora
+O vídeo configurado em `src/App.jsx` é `qwhBxg0DpgI`, fornecido no pedido. O player oficial fica disponível durante a navegação, com repetição e tentativa de reprodução ao abrir os portões. Alguns navegadores exigem clicar no play do player; se o proprietário restringir a incorporação, use o link para o YouTube. Não há download nem redistribuição do áudio. As fontes externas são opcionais (há fontes locais de sistema como alternativa).
+
+## Substituição
+Faça backup do projeto antigo antes de copiar os arquivos. O ZIP contém a nova implementação e as fotos; as antigas telas, jogos, áudios e dist não estão incluídos. As imagens originais não foram alteradas. Nenhum arquivo do projeto publicado foi modificado remotamente.
+
+## Verificação
+Sintaxe JSX analisada com o parser TypeScript, integridade das 23 imagens verificadas e fluxo dos sete novos selos testado com hooks simulados. A instalação de dependências não funcionou no ambiente de criação, portanto o build e a reprodução real do vídeo precisam ser testados localmente.
